@@ -1,5 +1,9 @@
 # FaB Arcane
 
+<p align="center">
+  <img src="glyph-sheet.png" alt="The Arcane Cipher — 24 sigils of the arcane language" width="720">
+</p>
+
 A typographic font of the *arcane language* sigils from **Flesh and Blood**.
 Every Latin letter you type becomes the matching arcane sigil — a hand-drawn
 substitution cipher.
@@ -60,13 +64,6 @@ reduced so they don't inflate beyond the intended size.
    `glyphs/<L>.svg` (y-down, baseline at y=800), viewable and editable.
 3. **`build_font.py`** — applies the flip into font space (y-up) and assembles the OTF (CFF)
    and TTF (`Cu2QuPen`, `reverse_direction=True` for correct holes in O and R).
-
-## Paper.design (glyph sheet)
-
-An editable glyph sheet assembled in **Paper Desktop** (MCP at `http://127.0.0.1:29979/mcp`,
-JSON-RPC+SSE — NOT the `pencil`/VS Code MCP). Each sigil is a real SVG/Path vector node.
-
-<https://app.paper.design/file/01KY2WT0QBNZWNDVRAH6XR562V>
 
 ## Install the font
 
