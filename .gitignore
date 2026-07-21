@@ -1,0 +1,11 @@
+# Regenerable pipeline intermediates (rebuilt from reference/ by scripts/)
+work/
+
+# Python
+__pycache__/
+*.pyc
+
+# Tooling / OS
+.claude/
+.playwright-mcp/
+.DS_Store
